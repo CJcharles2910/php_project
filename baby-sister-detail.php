@@ -71,6 +71,13 @@ while ($row=mysqli_fetch_array($ret)) {
             </div>   
          </div>
       </section>
+         <?php
+$bsid=$_GET['bsid'];
+$ret=mysqli_query($con,"select * from tblbabysitter where id='$bsid'");
+$cnt=1;
+while ($row=mysqli_fetch_array($ret)) {
+
+?>
       <!--//blog -->
     
    
