@@ -129,7 +129,106 @@ while ($row=mysqli_fetch_array($ret)) {
          
          </div>
       </section>
-      <!--//team -->
+           <section class="team py-lg-4 py-md-3 py-sm-3 py-3" id="team">
+         <div class="container py-lg-5 py-md-5 py-sm-4 py-3">
+            <h3 class="title text-center mb-lg-5 mb-md-4 mb-sm-4 mb-3">Our Babysitters</h3>
+            <div class="row">
+              
+               <?php
+
+$ret=mysqli_query($con,"select * from tblbabysitter");
+$cnt=1;
+while ($row=mysqli_fetch_array($ret)) {
+
+?>
+               <div class="col-lg-6 col-md-6 team-list-grid">
+                  <div class="row">
+                     <div class="col-lg-6 col-md-6 col-sm-6 team-grid-grid p-0 text-center">
+                        <img src="admin/images/<?php  echo $row['ProfilePic'];?>" width="200" height="200" class="img-fluid" alt="">
+                     </div>
+                      
+                     <div class="col-lg-6 col-md-6 col-sm-6 p-0">
+                        <div class="team-list-icon">
+                           <div class="text-grid-info">
+                              <h4><?php  echo $row['Name'];?></h4>
+                              <a href="baby-sister-detail.php?bsid=<?php  echo $row['id'];?>" class="product__img--link">
+                              <h6 class="mt-2">View Detail</h6></a>
+                           </div>
+                        </div>
+                     </div>  
+                  </div>
+               </div><?php } ?>
+            </div>
+         
+         </div>
+      </section>
+           <section class="team py-lg-4 py-md-3 py-sm-3 py-3" id="team">
+         <div class="container py-lg-5 py-md-5 py-sm-4 py-3">
+            <h3 class="title text-center mb-lg-5 mb-md-4 mb-sm-4 mb-3">Our Babysitters</h3>
+            <div class="row">
+              
+               <?php
+
+$ret=mysqli_query($con,"select * from tblbabysitter");
+$cnt=1;
+while ($row=mysqli_fetch_array($ret)) {
+
+?>
+               <div class="col-lg-6 col-md-6 team-list-grid">
+                  <div class="row">
+                     <div class="col-lg-6 col-md-6 col-sm-6 team-grid-grid p-0 text-center">
+                        <img src="admin/images/<?php  echo $row['ProfilePic'];?>" width="200" height="200" class="img-fluid" alt="">
+                     </div>
+                      
+                     <div class="col-lg-6 col-md-6 col-sm-6 p-0">
+                        <div class="team-list-icon">
+                           <div class="text-grid-info">
+                              <h4><?php  echo $row['Name'];?></h4>
+                              <a href="baby-sister-detail.php?bsid=<?php  echo $row['id'];?>" class="product__img--link">
+                              <h6 class="mt-2">View Detail</h6></a>
+                           </div>
+                        </div>
+                     </div>  
+                  </div>
+               </div><?php } ?>
+            </div>
+         
+         </div>
+      </section>
+      <section class="team py-lg-4 py-md-3 py-sm-3 py-3" id="team">
+         <div class="container py-lg-5 py-md-5 py-sm-4 py-3">
+            <h3 class="title text-center mb-lg-5 mb-md-4 mb-sm-4 mb-3">Our Babysitters</h3>
+            <div class="row">
+              
+               <?php
+
+$ret=mysqli_query($con,"select * from tblbabysitter");
+$cnt=1;
+while ($row=mysqli_fetch_array($ret)) {
+
+?>
+               <div class="col-lg-6 col-md-6 team-list-grid">
+                  <div class="row">
+                     <div class="col-lg-6 col-md-6 col-sm-6 team-grid-grid p-0 text-center">
+                        <img src="admin/images/<?php  echo $row['ProfilePic'];?>" width="200" height="200" class="img-fluid" alt="">
+                     </div>
+                      
+                     <div class="col-lg-6 col-md-6 col-sm-6 p-0">
+                        <div class="team-list-icon">
+                           <div class="text-grid-info">
+                              <h4><?php  echo $row['Name'];?></h4>
+                              <a href="baby-sister-detail.php?bsid=<?php  echo $row['id'];?>" class="product__img--link">
+                              <h6 class="mt-2">View Detail</h6></a>
+                           </div>
+                        </div>
+                     </div>  
+                  </div>
+               </div><?php } ?>
+            </div>
+         
+         </div>
+      </section>
+     <!--//team -->
      
    
       <!--//contact -->
